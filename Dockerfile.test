@@ -5,7 +5,7 @@
 # scripts/config shipped in the @gen3/workspaces npm package (version taken from
 # package.json), so it is cached separately and BuildKit builds it in parallel
 # with the `builder` stage. Output lands in /lite/work/jupyter-workspaces.
-FROM node:24.22.1-alpine3.23 AS lite
+FROM node:24.22.3-alpine3.23 AS lite
 
 RUN apk add --no-cache python3 py3-pip bash curl bzip2 uv git coreutils
 
@@ -51,7 +51,7 @@ RUN --mount=type=cache,target=/root/.cache/uv \
     ! find ./jupyter-workspaces -name '*.map' | grep -q .
 
 # Build stage
-FROM --platform=$BUILDPLATFORM node:24.22.1-alpine3.23 AS builder
+FROM --platform=$BUILDPLATFORM node:24.22.3-alpine3.23 AS builder
 
 ARG TARGETPLATFORM
 ARG BUILDPLATFORM
@@ -91,7 +91,7 @@ RUN --mount=type=cache,target=/ci/.next/cache \
 RUN ! find .next/standalone .next/static -name '*.map' | grep -q .
 
 # Production stage
-FROM node:24.22.1-alpine3.23 AS runner
+FROM node:24.22.3-alpine3.23 AS runner
 
 WORKDIR /ci
 
