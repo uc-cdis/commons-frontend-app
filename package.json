@@ -4,7 +4,7 @@
   "private": "true",
   "engines": {
     "npm": ">=11.19.1",
-    "node": ">=24.22.1"
+    "node": ">=24.22.3"
   },
   "scripts": {
     "lint": "oxlint .",
