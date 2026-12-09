@@ -1,0 +1,10 @@
+{
+  "pages": [
+    {
+      "path": "/StaticTest",
+      "title": "Static Test Page",
+      "description": "Description of Static Test Page",
+      "htmlFile": "staticPages/staticTest.html"
+    }
+  ]
+}
