@@ -47,7 +47,7 @@
         "tierLabel": "remote",
         "label": "Trusted Research Environment",
         "description": "Running with Remote Kernels",
-        "requirePayModel": true,
+        "requirePayModel": false,
         "workspaceAccountManagerTarget": "https://wadmin.vpodc.data-commons.org"
       },
       "settings": {
