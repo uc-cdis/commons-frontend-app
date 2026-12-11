@@ -3,6 +3,7 @@
     "free": {
       "label": "Jupyter Lite",
       "tier": "free",
+      "tierLabel": "lite",
       "description": "Instant startup and lightweight notebooks directly in your browser.",
       "features": ["Instant startup", "Lightweight notebooks", "Browser-based"],
       "buttonLabel": "Launch Local Workspace",
@@ -12,9 +13,10 @@
       }
     },
     "remote": {
-      "label": "Remote Kernel Runtime",
+      "label": "Trusted Research Environment",
       "tier": "remote",
-      "description": " Attach to remote compute for longer sessions and larger workloads.",
+      "tierLabel": "remote",
+      "description": "Remote kernel runtime. Attach to remote compute for longer sessions and larger workloads.",
       "features": [
         "Persistent sessions and gateway routing",
         "Designed for heavier workloads"
@@ -22,8 +24,34 @@
       "buttonLabel": "Launch Remote Workspace",
       "baseColor": "#42f5d422",
       "runningLabel": {
-        "label": "Remote Browser Environment",
-        "description": "Running via Remote Kernels (Paid Tier)"
+        "label": "Trusted Research Environment",
+        "description": "Running via Remote Kernels"
+      }
+    }
+  },
+  "tierConfiguration": {
+    "free": {
+      "dataAndTools": {
+        "width": 340
+      },
+      "toolbar": {
+        "tierLabel": "lite"
+      }
+    },
+    "remote": {
+      "enableOptions": true,
+      "dataAndTools": {
+        "width": 300
+      },
+      "toolbar": {
+        "tierLabel": "remote",
+        "label": "Trusted Research Environment",
+        "description": "Running with Remote Kernels",
+        "requirePayModel": false,
+        "workspaceAccountManagerTarget": "https://wadmin.vpodc.data-commons.org"
+      },
+      "settings": {
+        "enabled": false
       }
     }
   }
