@@ -1,0 +1,9 @@
+{
+  "content": [
+    {
+      "type": "markdown",
+      "text": "# 401: Unauthorized \n User is known but not authorized/activated in the system",
+      "className": "text-center"
+    }
+  ]
+}
