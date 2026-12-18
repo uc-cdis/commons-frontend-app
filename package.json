@@ -116,6 +116,9 @@
     "vite-plugin-svgr": "^5.2.0",
     "vitest": "^4.1.11"
   },
+  "overrides": {
+    "jsdom": "31.2.0"
+  },
   "allowScripts": {
     "core-js-pure": true,
     "unrs-resolver": true,
