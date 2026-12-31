@@ -33,6 +33,7 @@ import '@fontsource/poppins';
 
 import drsHostnames from '../../config/drsHostnames.json';
 import { loadContent } from '@/lib/content/loadContent';
+import SessionEndReload from '@/components/SessionEndReload';
 import Loading from '../components/Loading';
 import DatadogInit from '@/components/DatadogInit';
 
@@ -115,6 +116,7 @@ const Gen3App = ({
             modalsConfig={modalsConfig}
             protectedRoutesConfig={protectedRoutes}
           >
+            <SessionEndReload />
             <Component {...pageProps} />
           </Gen3Provider>
         </MantineProvider>
